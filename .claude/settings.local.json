@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -l files.zip)",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(NEXT_PUBLIC_SUPABASE_URL=\"https://example.supabase.co\" NEXT_PUBLIC_SUPABASE_ANON_KEY=\"dummy\" SUPABASE_SERVICE_ROLE_KEY=\"dummy\" CHANNEX_API_KEY=\"dummy\" CRON_SECRET=\"dummy\" npm run build)",
+      "Bash(curl -s -o /dev/null -w \"/ → HTTP %{http_code}\\\\n\" -L http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"/en/auth/login → HTTP %{http_code}\\\\n\" http://localhost:3000/en/auth/login)"
+    ]
+  }
+}

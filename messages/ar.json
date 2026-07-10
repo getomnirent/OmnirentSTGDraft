@@ -1,0 +1,70 @@
+{
+  "common": {
+    "appName": "أومنيرنت",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "create": "إنشاء",
+    "edit": "تعديل",
+    "archive": "أرشفة",
+    "delete": "حذف",
+    "retry": "إعادة المزامنة",
+    "loading": "جارٍ التحميل…",
+    "language": "اللغة",
+    "signOut": "تسجيل الخروج"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "listings": "الوحدات",
+    "calendar": "التقويم",
+    "reservations": "الحجوزات",
+    "admin": "لوحة الإدارة"
+  },
+  "onboarding": {
+    "title": "ابدأ الإعداد",
+    "profile": "أكمل ملفك الشخصي",
+    "listings": "أنشئ أول وحدة",
+    "connect": "اربط قناة",
+    "dismiss": "إخفاء"
+  },
+  "listings": {
+    "title": "الوحدات",
+    "new": "وحدة جديدة",
+    "defaultRate": "السعر الليلي الافتراضي",
+    "currency": "العملة",
+    "hasExistingBookings": "هل لديك حجوزات قائمة على هذه الوحدة؟",
+    "connect": "ربط",
+    "disconnect": "فصل",
+    "state": {
+      "draft": "مسودة",
+      "ready": "جاهزة",
+      "connecting": "جارٍ الربط…",
+      "connected": "متصلة",
+      "sync_error": "خطأ في المزامنة",
+      "disconnected": "غير متصلة"
+    }
+  },
+  "calendar": {
+    "title": "التقويم",
+    "setPrice": "تحديد السعر",
+    "block": "إغلاق",
+    "clear": "مسح",
+    "conflict": "تعارض"
+  },
+  "reservations": {
+    "title": "الحجوزات",
+    "new": "حجز جديد",
+    "guestName": "اسم الضيف",
+    "source": "المصدر",
+    "status": "الحالة",
+    "editGuest": "تعديل بيانات الضيف"
+  },
+  "admin": {
+    "leads": "العملاء المحتملون",
+    "users": "المستخدمون",
+    "health": "حالة الاتصال",
+    "activate": "تفعيل",
+    "reject": "رفض",
+    "resendInvite": "إعادة إرسال الدعوة",
+    "resetPassword": "إعادة تعيين كلمة المرور"
+  }
+}

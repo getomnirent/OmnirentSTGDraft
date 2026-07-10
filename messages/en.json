@@ -1,0 +1,70 @@
+{
+  "common": {
+    "appName": "Omnirent",
+    "save": "Save",
+    "cancel": "Cancel",
+    "create": "Create",
+    "edit": "Edit",
+    "archive": "Archive",
+    "delete": "Delete",
+    "retry": "Retry sync",
+    "loading": "Loading…",
+    "language": "Language",
+    "signOut": "Sign out"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "listings": "Listings",
+    "calendar": "Calendar",
+    "reservations": "Reservations",
+    "admin": "Admin Console"
+  },
+  "onboarding": {
+    "title": "Get set up",
+    "profile": "Complete your profile",
+    "listings": "Create your first listing",
+    "connect": "Connect a channel",
+    "dismiss": "Dismiss"
+  },
+  "listings": {
+    "title": "Listings",
+    "new": "New listing",
+    "defaultRate": "Default nightly rate",
+    "currency": "Currency",
+    "hasExistingBookings": "Do you have existing bookings on this listing?",
+    "connect": "Connect",
+    "disconnect": "Disconnect",
+    "state": {
+      "draft": "Draft",
+      "ready": "Ready",
+      "connecting": "Connecting…",
+      "connected": "Connected",
+      "sync_error": "Sync error",
+      "disconnected": "Disconnected"
+    }
+  },
+  "calendar": {
+    "title": "Calendar",
+    "setPrice": "Set price",
+    "block": "Block",
+    "clear": "Clear",
+    "conflict": "Conflict"
+  },
+  "reservations": {
+    "title": "Reservations",
+    "new": "New reservation",
+    "guestName": "Guest name",
+    "source": "Source",
+    "status": "Status",
+    "editGuest": "Edit guest details"
+  },
+  "admin": {
+    "leads": "Leads",
+    "users": "Users",
+    "health": "Connection health",
+    "activate": "Activate",
+    "reject": "Reject",
+    "resendInvite": "Resend invite",
+    "resetPassword": "Reset password"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/ari-worker",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/cron/revisions-poll",
+      "schedule": "*/3 * * * *"
+    }
+  ]
+}
