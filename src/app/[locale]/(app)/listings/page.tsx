@@ -20,13 +20,16 @@ export default async function ListingsPage() {
 
   return (
     <div className="space-y-6">
-      <div className="flex items-center justify-between">
+      {/* Page header: title left, create action right (mockup listings screen).
+          NewListingForm self-collapses to a "+ New listing" button; when opened it
+          expands into the inline form below the header. */}
+      <div className="flex items-start justify-between gap-4">
         <h1 className="text-2xl font-semibold">{t('title')}</h1>
       </div>
 
       <NewListingForm />
 
-      <div className="overflow-hidden rounded-lg border border-border">
+      <div className="overflow-hidden rounded-xl border border-border">
         <table className="w-full text-sm">
           <thead className="bg-muted/50 text-start">
             <tr>

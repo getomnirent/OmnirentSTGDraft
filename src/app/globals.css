@@ -2,26 +2,32 @@
 @tailwind components;
 @tailwind utilities;
 
-/* shadcn-style default tokens (light). Replaced when the getomnirent.com design-system
-   doc is provided (MVP.md §2/§16). */
+/* Brand tokens derived from the getomnirent design mockups: green primary + a
+   dark-green surface used for hero banners and the public landing panel.
+   NOTE (design guess): exact green hex values are approximated from the mockup
+   thumbnail — replace with the design-system doc values when available (MVP.md §2/§16). */
 :root {
   --background: 0 0% 100%;
-  --foreground: 222 47% 11%;
-  --primary: 173 80% 24%;
+  --foreground: 150 24% 12%;
+  --primary: 146 64% 30%;
   --primary-foreground: 0 0% 100%;
-  --muted: 210 40% 96%;
-  --muted-foreground: 215 16% 47%;
-  --border: 214 32% 91%;
+  --brand-dark: 152 55% 15%;
+  --brand-dark-foreground: 0 0% 100%;
+  --muted: 150 20% 97%;
+  --muted-foreground: 150 8% 42%;
+  --border: 150 16% 90%;
 }
 
 .dark {
-  --background: 222 47% 11%;
-  --foreground: 210 40% 98%;
-  --primary: 173 70% 40%;
-  --primary-foreground: 222 47% 11%;
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20% 65%;
-  --border: 217 33% 22%;
+  --background: 152 30% 8%;
+  --foreground: 150 20% 96%;
+  --primary: 146 55% 45%;
+  --primary-foreground: 152 40% 10%;
+  --brand-dark: 152 40% 12%;
+  --brand-dark-foreground: 0 0% 100%;
+  --muted: 152 20% 14%;
+  --muted-foreground: 150 12% 62%;
+  --border: 152 18% 20%;
 }
 
 body {

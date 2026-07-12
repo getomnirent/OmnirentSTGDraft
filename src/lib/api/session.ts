@@ -12,7 +12,10 @@ export interface Session {
 // unauthenticated. API routes use this to scope writes and to gate admin routes.
 export async function getSession(): Promise<Session | null> {
   // Dev-only bypass: a signed-in owner+admin so you can browse without auth.
+  // Set DEV_FORCE_LOGOUT=1 to simulate a logged-out visitor in mock mode (so you can see the
+  // public signup/sign-in landing) without wiring up real Supabase auth.
   if (isMockMode()) {
+    if (process.env.DEV_FORCE_LOGOUT === '1') return null;
     return { userId: 'dev-user', orgId: 'dev-org', role: 'owner', isAdmin: true };
   }
   const supabase = createClient();

@@ -12,6 +12,35 @@
     "language": "Language",
     "signOut": "Sign out"
   },
+  "auth": {
+    "signInTitle": "Sign in to Omnirent",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "activatedNote": "Accounts are activated by the Omnirent team. Contact your admin to reset a password.",
+    "noAccount": "Want to list with Omnirent?",
+    "requestAccess": "Request access",
+    "setPasswordTitle": "Set your password",
+    "newPassword": "New password",
+    "setPasswordCta": "Set password & continue"
+  },
+  "signup": {
+    "title": "List once. Reach everywhere.",
+    "subtitle": "Tell us about your units and the Omnirent team will get you set up. No account needed yet — we'll email you an invite once you're approved.",
+    "name": "Full name",
+    "email": "Work email",
+    "phone": "Phone",
+    "companyName": "Company name",
+    "approxUnitCount": "Approximate number of units",
+    "submit": "Request access",
+    "submitting": "Submitting…",
+    "successTitle": "Thanks — we've got your details.",
+    "successBody": "The Omnirent team will review your request and email you an invitation to set up your account. This usually takes less than a day.",
+    "backToSignIn": "Back to sign in",
+    "haveAccount": "Already have an account?",
+    "required": "Please fill in the required fields.",
+    "error": "Something went wrong. Please try again."
+  },
   "nav": {
     "dashboard": "Dashboard",
     "listings": "Listings",
@@ -21,6 +50,9 @@
   },
   "onboarding": {
     "title": "Get set up",
+    "heroTitle": "Your first listing goes live today.",
+    "heroSubtitle": "Follow these steps to publish and start receiving bookings across every channel.",
+    "gettingStarted": "Getting started",
     "profile": "Complete your profile",
     "listings": "Create your first listing",
     "connect": "Connect a channel",

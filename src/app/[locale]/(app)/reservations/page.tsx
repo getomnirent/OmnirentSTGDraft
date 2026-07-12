@@ -37,7 +37,7 @@ export default async function ReservationsPage() {
       <h1 className="text-2xl font-semibold">{t('title')}</h1>
 
       <NewReservationForm listings={listingOptions ?? []} />
-      <div className="overflow-x-auto rounded-lg border border-border">
+      <div className="overflow-x-auto rounded-xl border border-border">
         <table className="w-full text-sm">
           <thead className="bg-muted/50">
             <tr>

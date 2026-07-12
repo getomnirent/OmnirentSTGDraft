@@ -25,6 +25,11 @@ const config: Config = {
           DEFAULT: 'hsl(var(--muted))',
           foreground: 'hsl(var(--muted-foreground))',
         },
+        // Dark-green surface for hero banners / public landing panel (mockup screens 1 & landing).
+        'brand-dark': {
+          DEFAULT: 'hsl(var(--brand-dark))',
+          foreground: 'hsl(var(--brand-dark-foreground))',
+        },
         // Reservation source colors (calendar bars, §8.1)
         source: {
           booking: '#003580',
