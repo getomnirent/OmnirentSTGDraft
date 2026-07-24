@@ -25,5 +25,7 @@ export async function POST(_req: NextRequest, { params }: { params: { id: string
   if (error) return NextResponse.json({ error: error.message }, { status: 400 });
 
   await sendSetPasswordEmail(lead.email, link.properties?.action_link ?? env.appUrl());
-  return NextResponse.json({ ok: true });
+  // Return the freshly-generated link so the admin can copy + send it directly. Generating a
+  // new link invalidates the previous one; this one is consumed when the client sets a password.
+  return NextResponse.json({ ok: true, inviteLink: link.properties?.action_link ?? null });
 }

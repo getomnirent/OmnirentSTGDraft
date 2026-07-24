@@ -67,5 +67,12 @@ export async function POST(_req: NextRequest, { params }: { params: { id: string
     action: 'activate',
   });
 
-  return NextResponse.json({ ok: true, orgId: org.id });
+  // Return the invite link so the admin can copy it and send it to the client directly
+  // (email delivery is best-effort above; the copyable link is the reliable path). The token
+  // is single-use — consumed when the client sets their password, so the link then expires.
+  return NextResponse.json({
+    ok: true,
+    orgId: org.id,
+    inviteLink: linkData.properties?.action_link ?? null,
+  });
 }

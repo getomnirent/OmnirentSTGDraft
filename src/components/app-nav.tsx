@@ -1,12 +1,13 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { Building2, Calendar, ClipboardList, LayoutDashboard, Shield } from 'lucide-react';
+import { Building2, Calendar, ClipboardList, LayoutDashboard } from 'lucide-react';
 import { LanguageSwitcher } from './language-switcher';
 
-// Left sidebar for the authenticated app, matching the design mockups: brand logo at
+// Left sidebar for the authenticated CLIENT app, matching the design mockups: brand logo at
 // top, vertical nav, user chip pinned to the bottom. Uses logical spacing (ps/pe, start)
-// so the whole rail mirrors to the right edge under RTL (§12).
-export async function AppNav({ isAdmin, userLabel }: { isAdmin: boolean; userLabel?: string }) {
+// so the whole rail mirrors to the right edge under RTL (§12). The founder Ops Console is a
+// separate dashboard (the (admin) route group) with its own shell — no admin link here.
+export async function AppNav({ userLabel }: { userLabel?: string }) {
   const t = await getTranslations('nav');
   const items = [
     { href: '/', label: t('dashboard'), icon: LayoutDashboard },
@@ -39,17 +40,6 @@ export async function AppNav({ isAdmin, userLabel }: { isAdmin: boolean; userLab
               </Link>
             </li>
           ))}
-          {isAdmin && (
-            <li>
-              <Link
-                href="/admin"
-                className="flex items-center gap-2.5 rounded-md px-3 py-2 text-muted-foreground hover:bg-muted hover:text-foreground"
-              >
-                <Shield className="h-4 w-4" />
-                {t('admin')}
-              </Link>
-            </li>
-          )}
         </ul>
       </nav>
 

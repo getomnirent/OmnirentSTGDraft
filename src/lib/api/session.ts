@@ -1,4 +1,5 @@
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient } from '@/lib/supabase/admin';
 import { isMockMode } from '@/lib/dev/mock-client';
 
 export interface Session {
@@ -24,7 +25,12 @@ export async function getSession(): Promise<Session | null> {
   } = await supabase.auth.getUser();
   if (!user) return null;
 
-  const { data: profile } = await supabase
+  // Read the caller's OWN profile with the service-role client (bypasses RLS). This is the
+  // intended founder/admin path (0002_rls.sql): the org-scoped `profile_read` policy can't
+  // return a row for an admin whose org_id is null, and even for normal owners it depends on
+  // auth_org_id() which reads the profile first. We scope strictly to the verified auth.uid(),
+  // so this only ever exposes the signed-in user's single row.
+  const { data: profile } = await createAdminClient()
     .from('profiles')
     .select('org_id, role, is_admin')
     .eq('id', user.id)
